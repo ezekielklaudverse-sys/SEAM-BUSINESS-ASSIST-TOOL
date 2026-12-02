@@ -19,7 +19,7 @@ export default function SignupPage() {
       <section className="auth-form-panel">
         <Link href="/" className="auth-back-link"><ArrowLeft size={14}/>Back to home</Link>
         <div className="auth-form-wrap">
-          {submitted ? <div className="auth-success"><div className="auth-success-icon"><Check size={22}/></div><h2>You're on the list.</h2><p>Your Seam workspace is ready for the next setup step. Authentication will connect when Cognito is configured.</p><Link href="/dashboard" className="auth-submit">Open demo <ArrowRight size={16}/></Link></div> : <>
+          {submitted ? <div className="auth-success"><div className="auth-success-icon"><Check size={22}/></div><h2>You&apos;re on the list.</h2><p>Your Seam workspace is ready for the next setup step. Authentication will connect when Cognito is configured.</p><Link href="/dashboard" className="auth-submit">Open demo <ArrowRight size={16}/></Link></div> : <>
             <div className="auth-heading"><span>NEW WORKSPACE</span><h2>Create your account</h2><p>Start building a better customer experience.</p></div>
             <button className="auth-provider" type="button" onClick={() => setSubmitted(true)}><GoogleMark />Continue with Google</button>
             <div className="auth-divider"><span>or continue with email</span></div>
@@ -30,7 +30,7 @@ export default function SignupPage() {
               <button className="auth-submit" type="submit">Create workspace <ArrowRight size={16}/></button>
             </form>
             <p className="auth-switch">Already have an account? <Link href="/login">Log in</Link></p>
-            <p className="auth-terms">By continuing, you agree to Seam's Terms and Privacy Policy.</p>
+            <p className="auth-terms">By continuing, you agree to Seam&apos;s Terms and Privacy Policy.</p>
           </>}
         </div>
       </section>
